@@ -76,6 +76,13 @@ const blogPosts = ref<BlogPostObj[]>([
     link: "/blog-posts/2025-networth",
     tags: ["finance"],
   },
+  {
+    title: "2026 Annual Net Worth Review",
+    description: "I'm losing money!",
+    date: "2026-12-28",
+    link: "/blog-posts/2026-networth",
+    tags: ["finance"],
+  },
 ])
 </script>
 

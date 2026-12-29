@@ -33,6 +33,11 @@ const prev = ref({
     title: '2024 Annual Net Worth Review',
     description: "$100k net worth! 800 credit score!",
 })
+const next = ref({
+    path: '/blog-posts/2026-networth',
+    title: '2026 Annual Net Worth Review',
+    description: "I'm losing money!",
+})
 </script>
 
 <h1>2025 Annual Net Worth Review</h1>
@@ -80,7 +85,7 @@ const prev = ref({
     <span class="tagPills">finance</span>
 </span>
 
-<PrevNextButtons :prev="prev" />
+<PrevNextButtons :prev="prev" :next="next" />
 
 <style scoped>
 @import ".vitepress/theme/blog-posts.scss";
