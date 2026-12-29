@@ -4,6 +4,11 @@
 
 My blogsite powered by VitePress. This is my digital journal where I post my art, life updates, and whatever’s on my mind.
 
+### Noteworthy Features
+- [x] Filter by tags
+- [x] Sort by upload-date
+- [x] Convert spreadsheet data to HTML table
+
 ### Developer's note
 
 #### To run in dev mode
