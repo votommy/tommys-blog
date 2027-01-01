@@ -1,5 +1,9 @@
 import { defineConfig } from 'vitepress'
 
+/**
+ * The currentYear only evaluates during deployment, not every time the site loads.
+ * To update, run the Github Action.
+ */
 const currentYear = new Date().getFullYear();
 
 // https://vitepress.dev/reference/site-config
